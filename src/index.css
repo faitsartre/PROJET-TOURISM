@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-pixel: 'Silkscreen', monospace;
+
+    /* Primary Vibrant Farming RPG Design Tokens */
+    --color-grass-fresh: #75D94B;
+    --color-grass-bright: #55C83F;
+    --color-leaf: #319447;
+    --color-forest-deep: #185B38;
+    --color-pixel-dark: #253D2C;
+    --color-warm-cream: #FFF1C9;
+    --color-cream-light: #FFF9E6;
+    --color-pale-stone: #E9E0B4;
+    --color-terracotta: #D96546;
+    --color-sunflower: #FFD34F;
+    --color-sky-soft: #78D5F0;
+    --color-water-blue: #39B9D0;
+    --color-wood-warm: #98613C;
+    --color-coral: #F07870;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: #253D2C;
+    background-color: #4ea843;
+  }
+}
+
+.font-pixel {
+  font-family: 'Silkscreen', monospace;
+}
+
+/* Authentic retro pixel-art borders inspired by 16-bit cozy farming RPGs */
+.pixel-border-dark {
+  border: 3px solid #253D2C;
+  box-shadow: 0 4px 0 0 #253D2C;
+}
+
+.pixel-border-green {
+  border: 3px solid #185B38;
+  box-shadow: 0 4px 0 0 #185B38;
+}
+
+.pixel-border-retro {
+  box-shadow: 
+    0 -3px 0 0 #253D2C,
+    0 3px 0 0 #253D2C,
+    -3px 0 0 0 #253D2C,
+    3px 0 0 0 #253D2C;
+}
+
+.pixel-border-gold {
+  box-shadow: 
+    0 -3px 0 0 #98613C,
+    0 3px 0 0 #98613C,
+    -3px 0 0 0 #98613C,
+    3px 0 0 0 #98613C;
+}
+
+.pixel-border-sm {
+  box-shadow: 
+    0 -2px 0 0 #253D2C,
+    0 2px 0 0 #253D2C,
+    -2px 0 0 0 #253D2C,
+    2px 0 0 0 #253D2C;
+}
+
+/* Cozy RPG Warm Cream Panel */
+.pixel-panel-cream {
+  background-color: #FFF1C9;
+  border: 3px solid #253D2C;
+  box-shadow: 0 4px 0 0 #253D2C;
+}
+
+/* Vibrant Fresh Green RPG Button */
+.pixel-btn-green {
+  background-color: #55C83F;
+  color: #185B38;
+  border: 3px solid #253D2C;
+  box-shadow: 0 4px 0 0 #253D2C;
+  font-family: 'Silkscreen', monospace;
+  font-weight: bold;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+.pixel-btn-green:hover {
+  background-color: #75D94B;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 0 #253D2C;
+}
+.pixel-btn-green:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 0 #253D2C;
+}
+
+/* Sunflower Yellow Accent Button */
+.pixel-btn-sunflower {
+  background-color: #FFD34F;
+  color: #78350F;
+  border: 3px solid #253D2C;
+  box-shadow: 0 4px 0 0 #253D2C;
+  font-family: 'Silkscreen', monospace;
+  font-weight: bold;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+.pixel-btn-sunflower:hover {
+  background-color: #FFE07D;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 0 #253D2C;
+}
+.pixel-btn-sunflower:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 0 #253D2C;
+}
+
+/* Coral Accent Button */
+.pixel-btn-coral {
+  background-color: #F07870;
+  color: #FFFFFF;
+  border: 3px solid #253D2C;
+  box-shadow: 0 4px 0 0 #253D2C;
+  font-family: 'Silkscreen', monospace;
+  font-weight: bold;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+.pixel-btn-coral:hover {
+  background-color: #F7938C;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 0 #253D2C;
+}
+.pixel-btn-coral:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 0 #253D2C;
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Gentle botanical wind sway animation */
+@keyframes plantSway {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+.animate-plant-sway {
+  animation: plantSway 3s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* Subtle river shimmer animation */
+@keyframes waterRipple {
+  0%, 100% {
+    opacity: 0.7;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-1px);
+  }
+}
+
+.animate-water-ripple {
+  animation: waterRipple 2.5s ease-in-out infinite;
+}
+
+/* Subtle bobbing animation for Si Manis mascot */
+@keyframes mascotBob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+.animate-mascot-bob {
+  animation: mascotBob 1.6s ease-in-out infinite;
+}
+
+/* Meadow flower pattern overlay */
+.bg-meadow-pattern {
+  background-color: #55c83f;
+  background-image: 
+    radial-gradient(circle at 18px 24px, #ffffff 2px, transparent 2.5px),
+    radial-gradient(circle at 18px 24px, #ffd34f 1px, transparent 1.5px),
+    radial-gradient(circle at 74px 68px, #ffffff 2px, transparent 2.5px),
+    radial-gradient(circle at 74px 68px, #ffd34f 1px, transparent 1.5px),
+    radial-gradient(circle at 130px 38px, #75d94b 2.5px, transparent 3px),
+    radial-gradient(circle at 42px 96px, #75d94b 2.5px, transparent 3px);
+  background-size: 160px 140px;
+}

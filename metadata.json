@@ -1,0 +1,6 @@
+{
+  "name": "RuangDesa - Desa Wisata Interaktif",
+  "description": "Jelajahi keindahan desa wisata Indonesia melalui peta isometrik pixel-art interaktif, kelola tata ruang desa, dan temukan kearifan lokal Nusantara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
