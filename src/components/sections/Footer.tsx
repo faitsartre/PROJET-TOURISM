@@ -1,22 +1,22 @@
 import React from 'react';
-import { MapPin, Mail, Phone } from 'lucide-react';
+import { GraduationCap, Users, Sparkles } from 'lucide-react';
 
-interface FooterProps {
-  onScrollToMap: () => void;
-  onScrollToPackages: () => void;
-}
+export const Footer: React.FC = () => {
+  const creators = ['Fira', 'Aurum', 'Rara'];
+  const contributions = [
+    'Perancangan Desain Visual',
+    'Penyusunan Materi & Isi',
+    'Pemrograman Aplikasi',
+    'Penataan Tata Letak Laman',
+  ];
 
-export const Footer: React.FC<FooterProps> = ({
-  onScrollToMap,
-  onScrollToPackages,
-}) => {
   return (
-    <footer className="bg-[#253D2C] text-[#FFF1C9]/80 text-xs py-12 md:py-16 border-t-4 border-[#185B38] font-mono">
+    <footer className="bg-[#253D2C] text-[#FFF1C9]/85 text-xs py-12 md:py-14 border-t-4 border-[#185B38] font-sans">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 pb-12 border-b-2 border-[#185B38]/60">
-          {/* Col 1: Wordmark & Identity */}
-          <div className="space-y-3 md:col-span-1">
-            <div className="flex items-center gap-2">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b-2 border-[#185B38]/60">
+          {/* Col 1: Brand & Academic Purpose */}
+          <div className="space-y-3 md:col-span-5">
+            <div className="flex items-center gap-2.5">
               <span className="w-8 h-8 rounded-xl bg-[#55C83F] border border-[#253D2C] text-[#185B38] flex items-center justify-center font-pixel text-xs font-bold shadow-[0_2px_0_0_#185B38]">
                 RD
               </span>
@@ -24,106 +24,64 @@ export const Footer: React.FC<FooterProps> = ({
                 RUANGDESA
               </span>
             </div>
-            <p className="text-[#FFF1C9]/70 leading-relaxed text-xs font-medium">
-              Platform desa wisata Nusantara berbasis peta isometrik pixel-art interaktif. Menghubungkan pelancong dengan kearifan alam, agrowisata, dan budaya lokal berkelanjutan.
-            </p>
-          </div>
-
-          {/* Col 2: Navigation Mirror */}
-          <div>
-            <h4 className="text-xs font-pixel font-bold uppercase tracking-wider text-[#FFD34F] mb-3">
-              Navigasi Halaman
-            </h4>
-            <ul className="space-y-2">
-              <li>
-                <a
-                  href="#peta-desa"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onScrollToMap();
-                  }}
-                  className="hover:text-[#55C83F] transition-colors"
-                >
-                  Peta Isometrik Interaktif
-                </a>
-              </li>
-              <li>
-                <a href="#daya-tarik" className="hover:text-[#55C83F] transition-colors">
-                  Daya Tarik & Spot Wisata
-                </a>
-              </li>
-              <li>
-                <a href="#budaya-edukasi" className="hover:text-[#55C83F] transition-colors">
-                  Budaya & Filosofi Kearifan
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#paket-kunjungan"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onScrollToPackages();
-                  }}
-                  className="hover:text-[#55C83F] transition-colors"
-                >
-                  Paket Kunjungan & Live-In
-                </a>
-              </li>
-              <li>
-                <a href="#panduan" className="hover:text-[#55C83F] transition-colors">
-                  Panduan Pengunjung
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Col 3: Pengelola BUMDes & Kontak */}
-          <div>
-            <h4 className="text-xs font-pixel font-bold uppercase tracking-wider text-[#FFD34F] mb-3">
-              Sekretariat BUMDes
-            </h4>
-            <ul className="space-y-2 text-[#FFF1C9]/80">
-              <li className="flex items-start gap-2">
-                <MapPin size={14} className="text-[#55C83F] shrink-0 mt-0.5" />
-                <span>Balai Pertemuan Warga RuangDesa, Kawasan Agrowisata Lereng Nusantara</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <Mail size={14} className="text-[#55C83F] shrink-0" />
-                <span>halo@ruangdesa.id</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <Phone size={14} className="text-[#55C83F] shrink-0" />
-                <span>+62 812-3456-7890 (Layanan Warga)</span>
-              </li>
-            </ul>
-          </div>
-
-          {/* Col 4: Standar Pariwisata */}
-          <div>
-            <h4 className="text-xs font-pixel font-bold uppercase tracking-wider text-[#FFD34F] mb-3">
-              Komitmen Desa
-            </h4>
-            <p className="text-[#FFF1C9]/70 leading-relaxed mb-3 font-medium">
-              Menerapkan prinsip pariwisata berbasis masyarakat <em>(Community-Based Tourism)</em> yang mengutamakan kelestarian alam dan kesejahteraan warga desa.
-            </p>
-            <div className="text-[11px] text-[#55C83F] font-bold">
-              ✦ Bebas Polusi · Ramah Anak · Berkelanjutan
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#185B38]/70 border border-[#55C83F]/40 text-[#FFD34F] text-[11px] font-semibold">
+              <GraduationCap size={14} className="text-[#55C83F] shrink-0" />
+              <span>Proyek Akhir Mata Kuliah Tourisme</span>
             </div>
+            <p className="text-[#FFF1C9]/80 leading-relaxed text-xs sm:text-[13px] max-w-md">
+              Website ini dibuat dan digunakan secara khusus guna menyelesaikan proyek akhir mata kuliah <strong className="text-[#FFD34F] font-semibold">Tourisme</strong>. Seluruh elemen di dalamnya disusun sebagai karya tugas akhir pembelajaran pariwisata berbasis web interaktif.
+            </p>
+          </div>
+
+          {/* Col 2: Creators */}
+          <div className="space-y-3 md:col-span-4">
+            <h4 className="text-xs font-pixel font-bold uppercase tracking-wider text-[#FFD34F] flex items-center gap-1.5">
+              <Users size={14} className="text-[#55C83F]" />
+              <span>Tim Penyusun</span>
+            </h4>
+            <p className="text-[#FFF1C9]/80 leading-relaxed text-xs sm:text-[13px]">
+              Kami, <strong className="text-[#FFF1C9]">Fira</strong>, <strong className="text-[#FFF1C9]">Aurum</strong>, dan <strong className="text-[#FFF1C9]">Rara</strong>, menyelesaikan website ini bersama-sama secara kolaboratif dari tahap konsep hingga siap disajikan.
+            </p>
+            <div className="flex flex-wrap items-center gap-2 pt-1">
+              {creators.map((name) => (
+                <span
+                  key={name}
+                  className="px-3 py-1 rounded-lg bg-[#FFF1C9] text-[#185B38] border-2 border-[#185B38] font-pixel text-[11px] font-bold shadow-[0_2px_0_0_#185B38]"
+                >
+                  {name}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          {/* Col 3: Collaborative Scope */}
+          <div className="space-y-3 md:col-span-3">
+            <h4 className="text-xs font-pixel font-bold uppercase tracking-wider text-[#FFD34F] flex items-center gap-1.5">
+              <Sparkles size={14} className="text-[#55C83F]" />
+              <span>Dikerjakan Bersama</span>
+            </h4>
+            <ul className="space-y-2 text-[#FFF1C9]/80 text-xs sm:text-[13px]">
+              {contributions.map((item) => (
+                <li key={item} className="flex items-center gap-2">
+                  <span className="text-[#55C83F] font-bold">✦</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
 
-        {/* Bottom Bar: Quiet Copyright */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[#FFF1C9]/60 text-[11px]">
+        {/* Bottom Bar */}
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[#FFF1C9]/65 text-[11px]">
           <div>
-            &copy; 2026 RuangDesa. Des Potes-en-ciel.
+            &copy; 2026 RuangDesa · Proyek Akhir Mata Kuliah Tourisme
           </div>
-          <div className="flex items-center gap-4">
-            <span>Desa Wisata Gabugan & Pengilon Edupark</span>
-            <span>·</span>
-            <span>Pixel Art RPG Aesthetic</span>
+          <div>
+            Disusun bersama oleh Fira, Aurum, dan Rara
           </div>
         </div>
       </div>
     </footer>
   );
 };
+

@@ -1006,18 +1006,7 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <Footer
-        onScrollToMap={() => {
-          setActiveTab('worlds');
-          const el = document.getElementById('peta-desa');
-          if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }}
-        onScrollToPackages={() => {
-          setActiveTab('worlds');
-          const el = document.getElementById('paket-kunjungan');
-          if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }}
-      />
+      <Footer />
 
       {/* Selected Attraction Detail Modal */}
       {selectedAttractionModal && (
